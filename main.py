@@ -2,6 +2,7 @@ import argparse
 import os
 import re
 
+
 def change_ics_entries_to_delete(input_file, output_file):
     with open(input_file, 'r') as file:
         ics_content = file.read()
@@ -10,6 +11,7 @@ def change_ics_entries_to_delete(input_file, output_file):
 
     with open(output_file, 'w') as file:
         file.write(updated_ics_content)
+
 
 def replace_with_delete(match):
     event = match.group(0)
