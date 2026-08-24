@@ -19,8 +19,7 @@ def replace_with_delete(match):
     event = match.group(0)
     uid_match = re.search(r'UID:.*', event)
     if uid_match:
-        cancel_event = re.sub(r'^STATUS:.*\n', '', event, flags=re.MULTILINE)
-        cancel_event = re.sub(r'^METHOD:.*\n', '', cancel_event, flags=re.MULTILINE)
+        cancel_event = re.sub(r'^(?:STATUS|METHOD):.*\n', '', event, flags=re.MULTILINE)
         cancel_event = cancel_event.replace('BEGIN:VEVENT', 'BEGIN:VEVENT\nMETHOD:CANCEL\nSTATUS:CANCELLED')
         return cancel_event
     return event
