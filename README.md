@@ -2,9 +2,9 @@
 
 ## Overview
 
-Has it ever happened to you that you falsely imported a calendar to you personal accoutn? Do you need to delete a large number of events now from your calendar? Manually deleting each event is be time-consuming...
+Has it ever happened to you that you falsely imported a calendar to your personal accoutn? Do you need to delete a large number of events now from your calendar? Manually deleting each event can be time-consuming...
 
-A Python script designed to mark all events in an `.ics` calendar file as canceled. This script reads an existing `.ics` file, modifies the events to indicate cancellation, and writes the updated content to a new `.ics` file. This can be useful for bulk-deleting events from a calendar.
+This Python script is designed to mark all events in an `.ics` calendar file as canceled. It reads an existing `.ics` file, modifies the events to indicate cancellation, and writes the updated content to a new `.ics` file. This can be useful for bulk-deleting events from a calendar.
 
 ## Features
 
@@ -14,12 +14,12 @@ A Python script designed to mark all events in an `.ics` calendar file as cancel
 
 ## Requirements
 
-- Python 3.x
+- Python 3.2
 
 ## Installation
 
 1. Clone the repository or download the script file.
-2. Ensure you have Python 3.x installed on your system.
+2. Ensure you have Python installed on your system.
 
 ## Usage
 
