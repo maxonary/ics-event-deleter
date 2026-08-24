@@ -14,12 +14,12 @@ A Python script designed to mark all events in an `.ics` calendar file as cancel
 
 ## Requirements
 
-- Python 3.x
+- Python 3.2
 
 ## Installation
 
 1. Clone the repository or download the script file.
-2. Ensure you have Python 3.x installed on your system.
+2. Ensure you have Python installed on your system.
 
 ## Usage
 
