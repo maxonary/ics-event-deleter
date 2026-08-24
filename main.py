@@ -1,3 +1,4 @@
+import argparse
 import re
 
 def change_ics_entries_to_delete(input_file, output_file):
@@ -20,7 +21,20 @@ def replace_with_delete(match):
         return cancel_event
     return event
 
-input_file = 'calendar.ics'
-output_file = 'calendar_deleted.ics'
+
+# Get file names from command line
+parser = argparse.ArgumentParser(description="""
+    iCalendar Event Deleter
+    reads all events from the input .ics file,
+    marks each event as canceled by adding METHOD:CANCEL and STATUS:CANCELLED properties.
+    and writes the modified events to a new output .ics file.
+    """)
+parser.add_argument('input', nargs='?', default='calendar.ics', help="Input ICS File Name")
+parser.add_argument('output', nargs='?', default='calendar_deleted.ics', help="Output ICS File Name")
+args = parser.parse_args()
+
+input_file = args.input
+output_file = args.output
+
 change_ics_entries_to_delete(input_file, output_file)
 print(f"Updated calendar saved to {output_file}")
