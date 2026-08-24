@@ -21,3 +21,6 @@ ENV/
 
 # Ical files
 *.ics
+
+# IDE
+.idea/
