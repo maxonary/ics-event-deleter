@@ -1,4 +1,5 @@
 import argparse
+import os
 import re
 
 def change_ics_entries_to_delete(input_file, output_file):
@@ -35,6 +36,11 @@ args = parser.parse_args()
 
 input_file = args.input
 output_file = args.output
+
+# If the output file has no specified path, save it in the same directory as the input file
+if not os.path.dirname(output_file):
+    output_file = os.path.join(os.path.dirname(os.path.abspath(input_file)),
+                               output_file)
 
 change_ics_entries_to_delete(input_file, output_file)
 print(f"Updated calendar saved to {output_file}")
